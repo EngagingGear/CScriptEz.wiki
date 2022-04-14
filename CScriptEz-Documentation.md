@@ -203,7 +203,7 @@ In this case when CScriptEz is run with a file called, for example: `c:\Users\jo
 ## How to install the CScriptEz
 First of all download the installer and install the software. (You can if you prefer build it directly from the source code too.)
 
-[Installers are here](https://github.com/EngagingGear/CScriptEz/releases/tag/installers)
+[Installers are here](https://github.com/EngagingGear/CScriptEz/releases/tag/initial-release)
 
 Once the application installed you may start using the CScriptEz from Windows Explorer:
 
