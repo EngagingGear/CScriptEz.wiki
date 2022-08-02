@@ -200,6 +200,37 @@ In this case when CScriptEz is run with a file called, for example: `c:\Users\jo
 - Otherwise it removes any matching records (cascading to BinaryFile) and compiles the file as normal.
 
 
+## Clearing cache
+It is possible to clear cached compilations. This can be invoked by calling CscriptEz with --clear-cache [FileName] command. 
+If filename is given then the cached compilation will be cleared from the database for the specified file only.
+If the --clear-cache command was invoked without a filename then all cached compilations will be removed from database.
+
+
+## Clearing stale cache.
+It is possible to clear cached compilations for all files where the original csez file were removed from the disk. 
+To do this run CscriptEz with --clear-stale [FileName] command. 
+
+If filename is given then cached compilation will be cleared from the database for the specified file only if the file doesn't exist on the disk.
+If the --clear-stale command was invoked without the filename then the cache is searched for any entries that are for a csez file that no longer exists and is cleared for that entry.
+
+
+
+## Using Nuget packages
+If your script uses Nuget packages then the package should be specified with following directive in the top of the script:
+```
+//@nuget PACKAGE-NAME [VERSION] [ADDRESS]
+```
+
+[VERSION] is optional. If omitted then latest version will be used.
+
+[ADDRESS] is optional. If omitted then standard Nuget package repository at address **https://api.nuget.org/v3/index.json** will be used.
+
+```
+Example:
+//@nuget Newtonsoft.Json 13.0.1
+```
+
+
 ## How to install the CScriptEz
 First of all download the installer and install the software. (You can if you prefer build it directly from the source code too.)
 
